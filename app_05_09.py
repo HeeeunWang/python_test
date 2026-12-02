@@ -3,7 +3,7 @@ import streamlit as st
 import pandas as pd
 from common import parse_sales, summarize
 import time
-from helpers import lexical_answer, sample_documents, load_uploads
+from helpers import lexical_answer, sample_documents
 
 # 기본 환경
 st.set_page_config(page_title="미니 POS & 매출 대시보드", layout= "wide")
